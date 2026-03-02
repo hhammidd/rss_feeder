@@ -1,0 +1,7 @@
+/Users/hamidshafiekhani/Documents/New project/rss_feeder/src/main/java/com/example/rssfeeder/RssFeederApplication.java
+/Users/hamidshafiekhani/Documents/New project/rss_feeder/src/main/java/com/example/rssfeeder/config/AppConfig.java
+/Users/hamidshafiekhani/Documents/New project/rss_feeder/src/main/java/com/example/rssfeeder/config/OpenAiProperties.java
+/Users/hamidshafiekhani/Documents/New project/rss_feeder/src/main/java/com/example/rssfeeder/model/ArticleInput.java
+/Users/hamidshafiekhani/Documents/New project/rss_feeder/src/main/java/com/example/rssfeeder/service/KeywordSqlPrinter.java
+/Users/hamidshafiekhani/Documents/New project/rss_feeder/src/main/java/com/example/rssfeeder/service/LongTextProvider.java
+/Users/hamidshafiekhani/Documents/New project/rss_feeder/src/main/java/com/example/rssfeeder/service/OpenAiKeywordService.java

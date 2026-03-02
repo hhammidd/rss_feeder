@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: rss_feeder
+  datasource:
+    url: jdbc:postgresql://localhost:5432/rss_feeder
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: always
+
+openai:
+  api-key: ${OPENAI_API_KEY:}
+  model: gpt-4o-mini
+  url: https://api.openai.com/v1/chat/completions
